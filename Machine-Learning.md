@@ -10,4 +10,4 @@ Core to Omega's machine learning features is the ability to save game states enc
 To load game states, use the `GameState.Load()` or `GameState.LoadAll()` functions.
 
 ## Utilising Machine Learning
-When previously experienced game states are loaded for a game with finite outcomes, these are compared with the current game state to infer the ideal state. This can be done by calling `Game.GetWinningStates()`. This function will return a list of winning move stacks based on previously encountered states matching the current game state.
+When previously experienced game states are loaded for a game with finite outcomes, these are compared with the current game state to infer the ideal state. This can be done by calling `Game.GetWinningStates()`. This function will return a list of winning move trees based on previously encountered states matching the current game state.
