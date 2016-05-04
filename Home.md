@@ -10,4 +10,9 @@ The Omega framework is a series of tools designed to facilitate the construction
 
 # Installation
 
-TBD
+* Download the most recent release from the Releases tab.
+* Unzip the file contents and navigate to the folder where the archive was unzipped to.
+* Run `make install`.
+
+# Documentation
+The Omega framework is documented using Doxygen. To generate documentation, simply run `make doc`. This will generate Doxygen HTML in the doc directory.
