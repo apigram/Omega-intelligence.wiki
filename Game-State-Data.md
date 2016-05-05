@@ -1,10 +1,11 @@
 # Game State Data
-When a `GameState` object is created, it is passed a `GameData*` value. This abstract type allows Game States to store different kinds of situational data such as decision trees, node graphs, binary heaps, game boards, etc.
-NOTE: The GameData object passed to the GameState object must be a heap-allocated pointer (ie. one allocated using `new`).
+When a `GameState` object is created, it is passed a `GameData*[]` value. This abstract type allows Game States to store different kinds of situational data such as decision trees, node graphs, binary heaps, game boards, etc.
+
+NOTE: The GameData objects passed to the GameState object must be heap-allocated pointers (ie. Allocated using `new`); otherwise they will go out of scope. The GameState class will ensure that they are properly deallocated when the object is destroyed.
 
 # Predefined Data Objects
 
-The following pre-defined classes are available:
+The following pre-defined data classes are available:
 * `Tree` - Represents a tree object. These can be used for decision-making processes and also to represent a list of decisions already made.
     * `BinaryHeap` - Represents a Binary Heap (ie. a tree whose parent nodes have no more than 2 child nodes and is ordered accordingly). These are useful for sorting number and allowing speedy search.
     * `Treap` - Represents a random-order binary tree. These are useful for fast searching.
