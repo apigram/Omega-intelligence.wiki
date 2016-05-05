@@ -1,5 +1,5 @@
 # Game State Data
-When a `GameState` object is created, it is passed a `GameData*[]` value. This abstract type allows Game States to store different kinds of situational data such as decision trees, node graphs, binary heaps, game boards, etc.
+When a `GameState` object is created, it is passed a `GameData**` value. The `GameData` abstract type allows Game States to store different kinds of situational data such as decision trees, node graphs, binary heaps, game boards, etc.
 
 NOTE: The GameData objects passed to the GameState object must be heap-allocated pointers (ie. Allocated using `new`); otherwise they will go out of scope. The GameState class will ensure that they are properly deallocated when the object is destroyed.
 
