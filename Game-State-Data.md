@@ -1,7 +1,7 @@
 # Game State Data
-When a `GameState` object is created, it is passed a `GameData**` value. The `GameData` abstract type allows Game States to store different kinds of situational data such as decision trees, node graphs, binary heaps, game boards, etc.
+When a `GameState` object is created, it is passed a `std::dictionary<GameData*>*` value. The `GameData` abstract type allows Game States to store different kinds of situational data such as decision trees, node graphs, binary heaps, game boards, etc.
 
-NOTE: The GameData objects and array passed to the GameState object must be heap-allocated pointers (ie. Allocated using `new`); otherwise they will go out of scope. The GameState class will ensure that they are properly deallocated when the object is destroyed.
+NOTE: The GameData objects in the dictionary parameter must be heap-allocated pointers (ie. Allocated using `new`); otherwise they will go out of scope. The GameState class will ensure that they are properly deallocated when the object is destroyed.
 
 # Predefined Data Objects
 
@@ -21,3 +21,8 @@ The following virtual functions must be implemented:
 * `void SetData(void* data)`
 
 If you are subclassing a pre-defined data class, you must ensure its constructor is invoked as part of your subclass' constructor. Likewise, the destructor should also be invoked in this manner.
+
+# Obtaining GameData objects from a GameState:
+
+Obtaining the data within a GameState is very simple. All that you need to do is reference the data as you would an array by using subscripts ([]); however the value in the subscript should be the string value of the key the data was bound to.
+This subscript operator can also be used to add data to the game data list.
