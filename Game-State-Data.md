@@ -22,7 +22,7 @@ The following virtual functions must be implemented:
 
 If you are subclassing a pre-defined data class, you must ensure its constructor is invoked as part of your subclass' constructor. Likewise, the destructor should also be invoked in this manner.
 
-# Obtaining GameData objects from a GameState:
+# Obtaining GameData objects from a GameState
 
 Obtaining the data within a GameState is very simple. All that you need to do is reference the data as you would an array by using subscripts ([]); however the value in the subscript should be the string value of the key the data was bound to.
 This subscript operator can also be used to add data to the game data list.
