@@ -6,6 +6,8 @@ Omega contains a generic `Tree` template class that allows data to be stored as 
 ### Binary Heap
 A `BinaryHeap` object is a special case of a true binary tree that includes automatic node sorting when inserting or removing nodes. This kind of tree allows for O(log n) searches and is used internally as part of Set operations (described below).
 
+When data is added to a binary heap, it will be automatically sifted up to its correct position in the heap. When a node is deleted, the tree will be pruned and will automatically sift nodes down the tree until it is a balanced heap once again.
+
 ## Sets
 Omega contains a `Set` template class that can be used to store an unordered collection of objects. This class has the following operators:
 * Addition (+ operator) - Returns a new set with all objects from both sets, including duplicates.
