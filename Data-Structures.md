@@ -9,7 +9,7 @@ A `BinaryHeap` object is a special case of a true binary tree that includes auto
 When data is added to a binary heap, it will be automatically sifted up to its correct position in the heap. When a node is deleted, the tree will be pruned and will automatically sift nodes down the tree until it is a balanced heap once again.
 
 ### Treap
-A `Treap` object functions as an unordered binary tree that uses implicit priorities to maintain its order.
+A `Treap` object functions as an unordered binary tree that uses implicit randomly-generated priorities to maintain its order. Order is implicitly maintained whenever a node is added or deleted in a similar fashion to a binary heap.
 
 ## Graphs
 Omega contains a generic `Graph` class that can be used to represent a group of nodes connected to each other. A connection between nodes can have an optional weight assigned to it. This weight value allows for the graph to undergo standard algorithms such as Dijkstra's algorithm or A*. The result of these algorithms is an array of the node traversal path.
