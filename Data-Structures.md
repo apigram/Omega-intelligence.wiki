@@ -1,0 +1,20 @@
+Omega contains several different built-in data structures that developers can use to solve problems in an efficient manner.
+
+## Trees
+Omega contains a generic `Tree` template class that allows data to be stored as nodes in a n-ary tree. This template class can be specialised or extended to enhance its functionality or constrain it. An example of this is the built-in `BinaryHeap` template class.
+
+### Binary Heap
+A `BinaryHeap` object is a special case of a true binary tree that includes automatic node sorting when inserting or removing nodes. This kind of tree allows for O(log n) searches and is used internally as part of Set operations (described below).
+
+## Sets
+Omega contains a `Set` template class that can be used to store an unordered collection of objects. This class has the following operators:
+* Addition (+ operator) - Returns a new set with all objects from both sets, including duplicates.
+* Union (| operator) - Returns a new set that contains the values in both sets (without duplicates)
+* Intersect (& operator) - Returns a new set that contains the values common to both sets only.
+* Minus (- operator) - Returns a new set that contains the values in the first set that are not in the second set.
+* Equality (== operator) - Returns true if both sets contain the exact same objects (regardless of ordering); otherwise false.
+
+Union, Intersect, Equality and Minus operations employ binary heaps internally to speed up searches during the application of set theory.
+
+### Predicates
+Sets can be further expanded to generate subsets by using `SetPredicate` functors. These predicates will create subsets of the parent set where each element satisfies the predicate conditions. These resultant subsets can then have standard set operations (eg. Unions or intersects) applied to them to obtain sets that are the result of several different predicates.
