@@ -26,3 +26,8 @@ Union, Intersect, Equality and Minus operations employ binary heaps internally t
 
 ### Predicates
 Sets can be further expanded to generate subsets by using `SetPredicate` functors. These predicates will create subsets of the parent set where each element satisfies the predicate conditions. These resultant subsets can then have standard set operations (eg. Unions or intersects) applied to them to obtain sets that are the result of several different predicates.
+
+## Grid
+Omega contains a `Grid` class that can be used to store a 2D grid of data. This kind of data structure has many different uses eg. representation of a game board or a calculation matrix.
+
+Access to individual elements can be achieved by using the `()` operator, passing in an X and Y parameter. This operator can be used both to set a value and obtain a read-only value.
